@@ -1,3 +1,9 @@
+# CN域名直连(中国|公司|网络)
+DOMAIN-SUFFIX,cn
+DOMAIN-SUFFIX,xn--fiqs8s
+DOMAIN-SUFFIX,xn--55qx5d
+DOMAIN-SUFFIX,xn--io0a7i
+
 # 中国云服务商ip端
 # 阿里
 IP-CIDR,8.128.0.0/10,no-resolve
