@@ -9,7 +9,7 @@
   unified-delay: true
   tcp-concurrent: true
   udp: true
-  global-client-fingerprint: random
+  global-client-fingerprint: chrome
   geox-url:
     geosite: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat
     mmdb: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb
@@ -94,10 +94,9 @@
     nameserver:
       - https://dns.alidns.com/dns-query
       - https://doh.pub/dns-query
-
   rules:
     # 1. 优先放行：如果是国内域名或国内 IP 的 UDP 443，直接放行（不拦截）
     - AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,cn)),DIRECT
     - AND,((DST-PORT,443),(NETWORK,UDP),(GEOIP,CN)),DIRECT
     # 2. 密集拦截：经过上面放行后，剩下的绝对全都是海外 UDP 443，直接全部无脑拦截
-    - AND,((DST-PORT,443),(NETWORK,UDP)),REJECT 
+    - AND,((DST-PORT,443),(NETWORK,UDP)),REJECT
