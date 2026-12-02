@@ -22,25 +22,25 @@ sniffer:
   force-dns-mapping: true
   parse-pure-ip: true
   skip-domain:
-- +.push.apple.com
-- Mijia Cloud
-- dlg.io.mi.com
-- +.apple.com
+    - +.push.apple.com
+    - Mijia Cloud
+    - dlg.io.mi.com
+    - +.apple.com
   sniff:
     HTTP:
       port:
-- "80"
-- "8080"
+        - "80"
+        - "8080"
       override-destination: true
     TLS:
       port:
-- "443"
-- "8443"
+        - "443"
+        - "8443"
       override-destination: true
     QUIC:
       port:
-- "443"
-- "8443"
+       - "443"
+       - "8443"
       override-destination: true
 profile:
   store-selected: true
