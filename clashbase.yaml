@@ -9,8 +9,6 @@ mode: rule
 unified-delay: true
 tcp-concurrent: true
 udp: true
-reality-opts:
-  support-x25519mlkem768: true
 geox-url:
   geosite: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat
   mmdb: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb
