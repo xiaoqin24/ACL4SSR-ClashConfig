@@ -11,7 +11,6 @@ tcp-concurrent: true
 udp: true
 reality-opts:
   support-x25519mlkem768: true
-#global-client-fingerprint: chrome
 geox-url:
   geosite: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat
   mmdb: https://gh-proxy.com/https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb
