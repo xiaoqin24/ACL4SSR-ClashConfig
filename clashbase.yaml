@@ -97,9 +97,3 @@ dns:
     - 119.28.28.28
   #  - https://dns.alidns.com/dns-query
   #  - https://doh.pub/dns-query
-rules:
-  # 1. 优先放行：如果是国内域名或国内 IP 的 UDP 443，直接放行（不拦截）
-  - AND,((DST-PORT,443),(NETWORK,UDP),(GEOSITE,cn)),DIRECT
-  - AND,((DST-PORT,443),(NETWORK,UDP),(GEOIP,CN)),DIRECT
-  # 2. 密集拦截：经过上面放行后，剩下的绝对全都是海外 UDP 443，直接全部无脑拦截
-  - AND,((DST-PORT,443),(NETWORK,UDP)),REJECT
